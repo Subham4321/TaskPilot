@@ -44,13 +44,16 @@ taskpilot/
 
 ---
 
-##  Setup & Installation
+## 📸 Screenshots
 
-1️⃣ **Clone the repository**
+### 🔹 Login Page
+![Login Page](screenshots/login.png)
 
-```bash
-git clone https://github.com/Subham4321/TaskPilot.git
-cd TaskPilot
+### 🔹 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 🔹 Task Management
+![Tasks](screenshots/tasks.png)
 
 
 
