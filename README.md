@@ -49,8 +49,8 @@ taskpilot/
 1️⃣ **Clone the repository**
 
 ```bash
-git clone https://github.com/<yourusername>/TaskPilot.git
+git clone https://github.com/Subham4321/TaskPilot.git
 cd TaskPilot
 
-## 📂 Project Structure
+
 
