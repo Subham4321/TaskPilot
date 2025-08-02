@@ -44,16 +44,16 @@ taskpilot/
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 ### 🔹 Login Page
-![Login Page](screenshots/login.png)
+![Login Page]("C:\Users\HP\OneDrive\Documents\taskflow-api\screenshots\login.png.png")
 
 ### 🔹 Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard]("C:\Users\HP\OneDrive\Documents\taskflow-api\screenshots\dashboard.png.png")
 
 ### 🔹 Task Management
-![Tasks](screenshots/tasks.png)
+![Tasks]("C:\Users\HP\OneDrive\Documents\taskflow-api\screenshots\tasks.png.png")
 
 
 
