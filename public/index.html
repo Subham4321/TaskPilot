@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskPilot - Smart Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Authentication Section -->
+    <div id="auth-section" class="card">
+      <img src="logo.png" alt="TaskPilot Logo" class="logo">
+      <h1>TaskPilot</h1>
+      <p class="tagline">Your Co-Pilot for Productivity </p>
+      <h2 id="auth-title">Login</h2>
+
+      <div id="signup-fields" style="display: none;">
+        <input type="text" id="name" placeholder="Full Name">
+      </div>
+      <input type="email" id="email" placeholder="Email">
+      <input type="password" id="password" placeholder="Password">
+
+      <button onclick="handleAuth()">Submit</button>
+      <p id="toggle-auth">Don't have an account? <span onclick="toggleAuthMode()">Sign Up</span></p>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard" style="display:none;">
+      <div class="navbar">
+        <div class="brand">
+          <img src="logo.png" alt="TaskPilot Logo" class="logo-small">
+          <h1>TaskPilot Dashboard</h1>
+        </div>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </div>
+
+      <div class="task-input card">
+        <input type="text" id="taskTitle" placeholder="Task Title">
+        <input type="text" id="taskDesc" placeholder="Task Description">
+        <input type="date" id="taskDate">
+        <button onclick="createTask()">Add Task</button>
+      </div>
+
+      <div class="task-filters card">
+        <input type="text" id="searchBox" placeholder="🔍 Search tasks..." onkeyup="filterTasks()">
+        <select id="statusFilter" onchange="filterTasks()">
+          <option value="">All</option>
+          <option value="pending">Pending</option>
+          <option value="in_progress">In Progress</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
